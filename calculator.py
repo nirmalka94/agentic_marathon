@@ -1,27 +1,36 @@
-# Simple Calculator in Python
+import math
 
 print("Simple Calculator")
-print("Operations: +  -  *  /")
+print("Operations: +  -  *  /  sqrt")
 
-# Take input from user
-num1 = float(input("Enter first number: "))
-operator = input("Enter operator (+, -, *, /): ")
-num2 = float(input("Enter second number: "))
+# Take input
+operator = input("Enter operator (+, -, *, /, sqrt): ")
 
-# Perform calculation
-if operator == "+":
-    result = num1 + num2
-elif operator == "-":
-    result = num1 - num2
-elif operator == "*":
-    result = num1 * num2
-elif operator == "/":
-    if num2 != 0:
-        result = num1 / num2
+# Square root needs only one number
+if operator == "sqrt":
+    num = float(input("Enter number: "))
+    
+    if num >= 0:
+        result = math.sqrt(num)
     else:
-        result = "Error! Division by zero."
-else:
-    result = "Invalid operator"
+        result = "Error! Square root of negative number."
 
-# Display result
+else:
+    num1 = float(input("Enter first number: "))
+    num2 = float(input("Enter second number: "))
+
+    if operator == "+":
+        result = num1 + num2
+    elif operator == "-":
+        result = num1 - num2
+    elif operator == "*":
+        result = num1 * num2
+    elif operator == "/":
+        if num2 != 0:
+            result = num1 / num2
+        else:
+            result = "Error! Division by zero."
+    else:
+        result = "Invalid operator"
+
 print("Result:", result)
