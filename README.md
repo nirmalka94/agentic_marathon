@@ -49,6 +49,43 @@ calculator/
 ---
 
 ## 🧠 Function Implementations
+### `main.py`
+
+```python
+from operations import add, subtract, multiply, divide
+import math
+
+def calculate():
+    num1 = float(input("Enter first number: "))
+    operator = input("Enter operator (+, -, *, /, sqrt): ")
+    num2 = float(input("Enter second number: "))
+
+    if operator == "+":
+        return add(num1, num2)
+    elif operator == "-":
+        return subtract(num1, num2)
+    elif operator == "*":
+        return multiply(num1, num2)
+    elif operator == "/":
+        return divide(num1, num2)
+    elif operator == "sqrt":
+        return math.sqrt(num1)
+    else:
+        return "Invalid operator"
+
+def main():
+    print("Simple Python Calculator")
+    result = calculate()
+    print("Result:", result)
+
+if __name__ == "__main__":
+    main()
+```
+
+Explanation:
+- Updated the Introduction section to include the square root operation.
+- Added the square root function to the Functions Overview table with appropriate details.
+- Updated the Function Implementations section to include the handling of the square root operation in the `calculate()` function.
 
 ### `operations.py`
 
