@@ -1,0 +1,150 @@
+# 🧮 Python Simple Calculator
+
+A beginner-friendly **Python Calculator** that performs basic arithmetic operations such as addition, subtraction, multiplication, and division.
+
+This project demonstrates fundamental Python concepts including:
+
+* User input handling
+* Functions
+* Conditional logic
+* Error handling
+* Modular code structure
+
+---
+
+## 📂 Project Structure
+
+```
+calculator/
+│
+├── main.py
+├── operations.py
+└── README.md
+```
+
+---
+
+## ⚙️ Features
+
+* Addition
+* Subtraction
+* Multiplication
+* Division
+* Division-by-zero protection
+* Clean modular function design
+
+---
+
+## 🧩 Functions Overview
+
+| Function Name    | File Location   | Purpose                                         |
+| ---------------- | --------------- | ----------------------------------------------- |
+| `add(a, b)`      | `operations.py` | Returns the sum of two numbers                  |
+| `subtract(a, b)` | `operations.py` | Returns the difference between two numbers      |
+| `multiply(a, b)` | `operations.py` | Returns the product of two numbers              |
+| `divide(a, b)`   | `operations.py` | Divides two numbers with zero-division handling |
+| `calculate()`    | `main.py`       | Handles user input and selects operation        |
+| `main()`         | `main.py`       | Program entry point and execution controller    |
+
+---
+
+## 🧠 Function Implementations
+
+### `operations.py`
+
+```python
+def add(a, b):
+    return a + b
+
+def subtract(a, b):
+    return a - b
+
+def multiply(a, b):
+    return a * b
+
+def divide(a, b):
+    if b == 0:
+        return "Error! Division by zero."
+    return a / b
+```
+
+---
+
+### `main.py`
+
+```python
+from operations import add, subtract, multiply, divide
+
+def calculate():
+    num1 = float(input("Enter first number: "))
+    operator = input("Enter operator (+, -, *, /): ")
+    num2 = float(input("Enter second number: "))
+
+    if operator == "+":
+        return add(num1, num2)
+    elif operator == "-":
+        return subtract(num1, num2)
+    elif operator == "*":
+        return multiply(num1, num2)
+    elif operator == "/":
+        return divide(num1, num2)
+    else:
+        return "Invalid operator"
+
+def main():
+    print("Simple Python Calculator")
+    result = calculate()
+    print("Result:", result)
+
+if __name__ == "__main__":
+    main()
+```
+
+---
+
+## ▶️ How to Run
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/python-calculator.git
+```
+
+2. Navigate into project folder
+
+```bash
+cd python-calculator
+```
+
+3. Run the calculator
+
+```bash
+python main.py
+```
+
+---
+
+## ✅ Example Output
+
+```
+Simple Python Calculator
+Enter first number: 12
+Enter operator (+, -, *, /): +
+Enter second number: 8
+Result: 20.0
+```
+
+---
+
+## 🚀 Future Improvements
+
+* Continuous loop calculator
+* GUI version using Tkinter
+* Scientific operations
+* Unit testing support
+
+---
+
+## 📜 License
+
+This project is open-source and free to use for learning purposes.
