@@ -148,3 +148,21 @@ Result: 20.0
 ## 📜 License
 
 This project is open-source and free to use for learning purposes.
+
+
+## Recent Updates
+ Based on the provided code changes, here are the affected documentation sections that need to be updated:
+
+1. **Introduction**: The change in the print statement for operations indicates a new feature addition (square root operation). Update the introductory text and add square root to the list of supported operations.
+
+```
+print("Operations: +  -  *  /  sqrt")
+```
+
+2. **Functions Overview**: Since a new function is not introduced, there's no need to update this section. However, you may choose to clarify that the `math.sqrt()` function from the `math` module is used for the square root operation.
+
+3. **🧩 Functions Overview Table**: Add `math.sqrt()` to the list of functions with its location in the documentation. Since this function is not defined within your project, simply provide a link or mention that it belongs to Python's built-in `math` module.
+
+4. **🧠 Function Implementations** (`main.py` section): Explain how user input handles the selection of square root operation when the user enters 'sqrt' as an operator.
+
+5. **▶️ How to Run**: There is no need for changes, but you may consider mentioning that importing math is necessary if users decide to use the square root function in their calculations.
